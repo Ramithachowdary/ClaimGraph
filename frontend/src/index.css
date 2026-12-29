@@ -1,0 +1,10 @@
+:root {
+  color: #1b2430;
+  background: #f4f1ea;
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  line-height: 1.45;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, select { font: inherit; }

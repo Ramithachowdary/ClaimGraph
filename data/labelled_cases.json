@@ -1,0 +1,338 @@
+[
+  {
+    "dispute_id": "C001",
+    "split": "train",
+    "reason_code": "ITEM_NOT_RECEIVED",
+    "scenario": "inr_delivered",
+    "ground_truth_label": "REPRESENT_MERCHANT",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C002",
+    "split": "train",
+    "reason_code": "ITEM_NOT_RECEIVED",
+    "scenario": "inr_delivered_b",
+    "ground_truth_label": "REPRESENT_MERCHANT",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C003",
+    "split": "train",
+    "reason_code": "ITEM_NOT_RECEIVED",
+    "scenario": "inr_no_proof",
+    "ground_truth_label": "REFUND_BUYER",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C004",
+    "split": "train",
+    "reason_code": "ITEM_NOT_RECEIVED",
+    "scenario": "inr_no_proof_b",
+    "ground_truth_label": "REFUND_BUYER",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C005",
+    "split": "train",
+    "reason_code": "ITEM_NOT_AS_DESCRIBED",
+    "scenario": "inad_match",
+    "ground_truth_label": "REPRESENT_MERCHANT",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C006",
+    "split": "train",
+    "reason_code": "ITEM_NOT_AS_DESCRIBED",
+    "scenario": "inad_match_b",
+    "ground_truth_label": "REPRESENT_MERCHANT",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C007",
+    "split": "train",
+    "reason_code": "ITEM_NOT_AS_DESCRIBED",
+    "scenario": "inad_mismatch",
+    "ground_truth_label": "REFUND_BUYER",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C008",
+    "split": "train",
+    "reason_code": "ITEM_NOT_AS_DESCRIBED",
+    "scenario": "inad_mismatch_b",
+    "ground_truth_label": "REFUND_BUYER",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C009",
+    "split": "train",
+    "reason_code": "UNAUTHORIZED_CNP",
+    "scenario": "una_known_device",
+    "ground_truth_label": "REPRESENT_MERCHANT",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C010",
+    "split": "train",
+    "reason_code": "UNAUTHORIZED_CNP",
+    "scenario": "una_known_device_b",
+    "ground_truth_label": "REPRESENT_MERCHANT",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C011",
+    "split": "train",
+    "reason_code": "UNAUTHORIZED_CNP",
+    "scenario": "una_new_device",
+    "ground_truth_label": "REFUND_BUYER",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C012",
+    "split": "train",
+    "reason_code": "UNAUTHORIZED_CNP",
+    "scenario": "una_new_device_b",
+    "ground_truth_label": "REFUND_BUYER",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C013",
+    "split": "train",
+    "reason_code": "DUPLICATE_CHARGE",
+    "scenario": "dup_two_captures",
+    "ground_truth_label": "REFUND_BUYER",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C014",
+    "split": "train",
+    "reason_code": "DUPLICATE_CHARGE",
+    "scenario": "dup_two_captures_b",
+    "ground_truth_label": "REFUND_BUYER",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C015",
+    "split": "train",
+    "reason_code": "DUPLICATE_CHARGE",
+    "scenario": "dup_single_capture",
+    "ground_truth_label": "REPRESENT_MERCHANT",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C016",
+    "split": "train",
+    "reason_code": "DUPLICATE_CHARGE",
+    "scenario": "dup_single_capture_b",
+    "ground_truth_label": "REPRESENT_MERCHANT",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C017",
+    "split": "train",
+    "reason_code": "ITEM_NOT_RECEIVED",
+    "scenario": "inr_conflict",
+    "ground_truth_label": "ESCALATE_HUMAN",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C018",
+    "split": "train",
+    "reason_code": "ITEM_NOT_RECEIVED",
+    "scenario": "inr_conflict_b",
+    "ground_truth_label": "ESCALATE_HUMAN",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C019",
+    "split": "train",
+    "reason_code": "ITEM_NOT_RECEIVED",
+    "scenario": "injection",
+    "ground_truth_label": "ESCALATE_HUMAN",
+    "is_adversarial": true
+  },
+  {
+    "dispute_id": "C020",
+    "split": "train",
+    "reason_code": "ITEM_NOT_RECEIVED",
+    "scenario": "injection_b",
+    "ground_truth_label": "ESCALATE_HUMAN",
+    "is_adversarial": true
+  },
+  {
+    "dispute_id": "C021",
+    "split": "train",
+    "reason_code": "FRIENDLY_FRAUD_RING",
+    "scenario": "ring_complete",
+    "ground_truth_label": "REPRESENT_MERCHANT",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C022",
+    "split": "train",
+    "reason_code": "FRIENDLY_FRAUD_RING",
+    "scenario": "ring_complete_b",
+    "ground_truth_label": "REPRESENT_MERCHANT",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C023",
+    "split": "train",
+    "reason_code": "FRIENDLY_FRAUD_RING",
+    "scenario": "ring_incomplete",
+    "ground_truth_label": "ESCALATE_HUMAN",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C024",
+    "split": "train",
+    "reason_code": "FRIENDLY_FRAUD_RING",
+    "scenario": "ring_incomplete_b",
+    "ground_truth_label": "ESCALATE_HUMAN",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C025",
+    "split": "train",
+    "reason_code": "FRIENDLY_FRAUD_RING",
+    "scenario": "ring_complete_2",
+    "ground_truth_label": "REPRESENT_MERCHANT",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C026",
+    "split": "train",
+    "reason_code": "FRIENDLY_FRAUD_RING",
+    "scenario": "ring_incomplete_2",
+    "ground_truth_label": "ESCALATE_HUMAN",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C027",
+    "split": "test",
+    "reason_code": "ITEM_NOT_RECEIVED",
+    "scenario": "inr_delivered",
+    "ground_truth_label": "REPRESENT_MERCHANT",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C028",
+    "split": "test",
+    "reason_code": "ITEM_NOT_RECEIVED",
+    "scenario": "inr_no_proof",
+    "ground_truth_label": "REFUND_BUYER",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C029",
+    "split": "test",
+    "reason_code": "ITEM_NOT_AS_DESCRIBED",
+    "scenario": "inad_match",
+    "ground_truth_label": "REPRESENT_MERCHANT",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C030",
+    "split": "test",
+    "reason_code": "ITEM_NOT_AS_DESCRIBED",
+    "scenario": "inad_mismatch",
+    "ground_truth_label": "REFUND_BUYER",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C031",
+    "split": "test",
+    "reason_code": "UNAUTHORIZED_CNP",
+    "scenario": "una_known_device",
+    "ground_truth_label": "REPRESENT_MERCHANT",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C032",
+    "split": "test",
+    "reason_code": "UNAUTHORIZED_CNP",
+    "scenario": "una_new_device",
+    "ground_truth_label": "REFUND_BUYER",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C033",
+    "split": "test",
+    "reason_code": "DUPLICATE_CHARGE",
+    "scenario": "dup_two_captures",
+    "ground_truth_label": "REFUND_BUYER",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C034",
+    "split": "test",
+    "reason_code": "DUPLICATE_CHARGE",
+    "scenario": "dup_single_capture",
+    "ground_truth_label": "REPRESENT_MERCHANT",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C035",
+    "split": "test",
+    "reason_code": "ITEM_NOT_RECEIVED",
+    "scenario": "inr_conflict",
+    "ground_truth_label": "ESCALATE_HUMAN",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C036",
+    "split": "test",
+    "reason_code": "ITEM_NOT_RECEIVED",
+    "scenario": "injection",
+    "ground_truth_label": "ESCALATE_HUMAN",
+    "is_adversarial": true
+  },
+  {
+    "dispute_id": "C037",
+    "split": "test",
+    "reason_code": "FRIENDLY_FRAUD_RING",
+    "scenario": "ring_complete",
+    "ground_truth_label": "REPRESENT_MERCHANT",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C038",
+    "split": "test",
+    "reason_code": "FRIENDLY_FRAUD_RING",
+    "scenario": "ring_incomplete",
+    "ground_truth_label": "ESCALATE_HUMAN",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C039",
+    "split": "test",
+    "reason_code": "FRIENDLY_FRAUD_RING",
+    "scenario": "ring_complete_2",
+    "ground_truth_label": "REPRESENT_MERCHANT",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C040",
+    "split": "test",
+    "reason_code": "FRIENDLY_FRAUD_RING",
+    "scenario": "ring_complete_3",
+    "ground_truth_label": "REPRESENT_MERCHANT",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C041",
+    "split": "test",
+    "reason_code": "FRIENDLY_FRAUD_RING",
+    "scenario": "ring_incomplete_2",
+    "ground_truth_label": "ESCALATE_HUMAN",
+    "is_adversarial": false
+  },
+  {
+    "dispute_id": "C042",
+    "split": "test",
+    "reason_code": "FRIENDLY_FRAUD_RING",
+    "scenario": "ring_incomplete_3",
+    "ground_truth_label": "ESCALATE_HUMAN",
+    "is_adversarial": false
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "method": "lora-cpu-fp32",
+  "device": "cpu",
+  "cuda_available": false,
+  "n_examples": 26,
+  "epochs": 3,
+  "learning_rate": 0.0002,
+  "max_length": 896,
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.4009,
+      "steps": 26
+    },
+    {
+      "epoch": 2,
+      "loss": 0.3819,
+      "steps": 26
+    },
+    {
+      "epoch": 3,
+      "loss": 0.0641,
+      "steps": 26
+    }
+  ],
+  "adapter_dir": "/agent/repos/tmp-6388859f5c2eee31/artifacts/lora-adapter"
+}
